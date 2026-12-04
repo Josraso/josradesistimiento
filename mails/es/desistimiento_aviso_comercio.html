@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Nueva solicitud de desistimiento</title>
+</head>
+<body style="font-family: Arial, sans-serif; line-height: 1.6; color: #333; max-width: 600px; margin: 0 auto; padding: 20px;">
+<div style="background: #f8f9fa; border-radius: 8px; padding: 30px;">
+  <h2 style="color: #e67e22; margin-top: 0;">Nueva solicitud de desistimiento</h2>
+  <p>Se ha registrado la solicitud <strong>#JOSRA-{id_desistimiento}</strong>.</p>
+  <div style="background: #fff; border: 1px solid #dee2e6; border-radius: 6px; padding: 16px; margin: 20px 0;">
+    <table style="width: 100%; border-collapse: collapse;">
+      <tr><td style="padding: 6px 0; color: #666; width: 40%; vertical-align: top;">Pedido:</td><td style="padding: 6px 0;">{referencia}</td></tr>
+      <tr><td style="padding: 6px 0; color: #666; width: 40%; vertical-align: top;">Cliente:</td><td style="padding: 6px 0;">{nombre}</td></tr>
+      <tr><td style="padding: 6px 0; color: #666; width: 40%; vertical-align: top;">Email:</td><td style="padding: 6px 0;">{email}</td></tr>
+      <tr><td style="padding: 6px 0; color: #666; width: 40%; vertical-align: top;">Motivo:</td><td style="padding: 6px 0;">{motivo}</td></tr>
+      <tr><td style="padding: 6px 0; color: #666; width: 40%; vertical-align: top;">Comentario:</td><td style="padding: 6px 0;">{comentario}</td></tr>
+      <tr><td style="padding: 6px 0; color: #666; width: 40%; vertical-align: top;">Fecha y hora:</td><td style="padding: 6px 0;">{fecha}</td></tr>
+      <tr><td style="padding: 6px 0; color: #666; width: 40%; vertical-align: top;">Fotos adjuntas:</td><td style="padding: 6px 0;">{fotos}</td></tr>
+      <tr><td style="padding: 6px 0; color: #666; width: 40%; vertical-align: top;">Reembolsar antes de:</td><td style="padding: 6px 0;">{fecha_limite}</td></tr>
+    </table>
+  </div>
+  <h4>Productos</h4>
+  {productos_html}
+  <p>Gestiónala desde Módulos > Botón de Desistimiento > Configurar. El reembolso debe hacerse antes de la fecha indicada (art. 13 Directiva 2011/83/UE).</p>
+
+  <hr style="border: none; border-top: 1px solid #eee; margin: 20px 0;">
+  <p style="font-size: 12px; color: #999;">Aviso automático del módulo de desistimiento.<br><strong>{shop_name}</strong> · {shop_url}</p>
+</div>
+</body>
+</html>
